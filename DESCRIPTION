@@ -1,0 +1,17 @@
+Package: NBPEACS
+Title: Nested Cross-Validation and Locked Scoring for the NBPE-ACS Plaque Erosion Model
+Version: 1.0.0
+Authors@R: person("Chengxing", "Liu", role = c("aut", "cre"), email = "lcx_7890@126.com")
+Description: Statistical modeling code accompanying the NBPE-ACS study:
+    leakage-controlled repeated stratified nested cross-validation,
+    discrimination/calibration/decision-curve evaluation metrics,
+    stratified bootstrap confidence intervals, and fixed scoring of the
+    MMP8 + NEBL + eGFR qPCR-clinical plaque erosion model.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Imports:
+    data.table,
+    glmnet,
+    logistf,
+    pROC,
+    stats
